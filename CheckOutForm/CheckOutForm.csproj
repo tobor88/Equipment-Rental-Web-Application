@@ -11,7 +11,7 @@
   <ItemGroup>
     <PackageReference Include="bootstrap.daterangepicker" Version="2.1.24.1" />
     <PackageReference Include="BootstrapMvc.Bootstrap4" Version="1.2.0" />
-    <PackageReference Include="Mailkit" Version="2.3.1.6" />
+    <PackageReference Include="Mailkit" Version="4.16.0" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="3.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="3.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="3.0.0" />
